@@ -13,7 +13,7 @@ text{font-family:Arial,sans-serif;fill:#f7f9fc;font-weight:700}
     <rect width="328" height="107" rx="14" fill="#61f6e7" fill-opacity=".05" stroke="#61f6e7" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#61f6e7" stroke-width="2" class="spark" style="animation-delay:-0.35s"/>
     <path d="M3 7l9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5m-9 5v10" transform="translate(35 34) scale(1.65)" fill="none" stroke="#61f6e7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="104" y="42" font-size="23" style="fill:#61f6e7">Public repos</text><text x="104" y="79" font-size="31">13</text></g><g transform="translate(717,90)">
+    <text x="104" y="42" font-size="23" style="fill:#61f6e7">Public repos</text><text x="104" y="79" font-size="31">14</text></g><g transform="translate(717,90)">
     <rect width="328" height="107" rx="14" fill="#ffd389" fill-opacity=".05" stroke="#ffd389" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#ffd389" stroke-width="2" class="spark" style="animation-delay:-0.7s"/>
     <path d="M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z" transform="translate(35 34) scale(1.65)" fill="none" stroke="#ffd389" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
@@ -21,11 +21,11 @@ text{font-family:Arial,sans-serif;fill:#f7f9fc;font-weight:700}
     <rect width="328" height="107" rx="14" fill="#99e4ab" fill-opacity=".05" stroke="#99e4ab" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#99e4ab" stroke-width="2" class="spark" style="animation-delay:-1.0499999999999998s"/>
     <path d="M2 14h5l3-9 4 15 3-9 2 3h3" transform="translate(35 34) scale(1.65)" fill="none" stroke="#99e4ab" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="104" y="42" font-size="23" style="fill:#99e4ab">Active days</text><text x="104" y="79" font-size="31">32</text></g><g transform="translate(375,210)">
+    <text x="104" y="42" font-size="23" style="fill:#99e4ab">Active days</text><text x="104" y="79" font-size="31">36</text></g><g transform="translate(375,210)">
     <rect width="328" height="107" rx="14" fill="#fc957c" fill-opacity=".05" stroke="#fc957c" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#fc957c" stroke-width="2" class="spark" style="animation-delay:-1.4s"/>
     <path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2v2q0 5 6 5M18 5h4v2q0 5-6 5M12 15v6M7 21h10" transform="translate(35 34) scale(1.65)" fill="none" stroke="#fc957c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="104" y="42" font-size="23" style="fill:#fc957c">Best day</text><text x="104" y="79" font-size="24">15 contributions</text></g><g transform="translate(717,210)">
+    <text x="104" y="42" font-size="23" style="fill:#fc957c">Best day</text><text x="104" y="79" font-size="24">14 contributions</text></g><g transform="translate(717,210)">
     <rect width="328" height="107" rx="14" fill="#ffcf89" fill-opacity=".05" stroke="#ffcf89" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#ffcf89" stroke-width="2" class="spark" style="animation-delay:-1.75s"/>
     <path d="M5 10h14v11H5ZM8 10V7a4 4 0 0 1 8 0v3m-4 4v3" transform="translate(35 34) scale(1.65)" fill="none" stroke="#ffcf89" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
