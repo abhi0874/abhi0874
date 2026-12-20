@@ -44,7 +44,7 @@
 
 ## What I’m building
 
-<img width="100%" src="./assets/orchestrator.svg" alt="Multi-Agent Orchestrator compares one agent with a supervised team on the same task and checks their final output."/>
+<img width="100%" src="./assets/orchestrator-solo.svg" alt="I’m building Multi-Agent Orchestrator on my own to compare how one AI agent and multiple AI agents handle the same task."/>
 
 ## Contributions
 
