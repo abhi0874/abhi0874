@@ -11,8 +11,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signature-still.webp"/>
-  <img width="100%" src="./assets/signature.webp" alt="My avatar signs Abhishesh in cyan light on glass, then turns and makes a peace sign."/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signature-poster.webp"/>
+  <source media="(max-width: 650px)" srcset="./assets/signature-mobile.webp"/>
+  <img width="100%" src="./assets/signature-desktop.webp" alt="My avatar signs Abhishesh in cyan light on glass, then turns and makes a peace sign."/>
 </picture>
 
 ## Me in ASCII
