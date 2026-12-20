@@ -12,8 +12,8 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signature-poster.webp"/>
-  <source media="(max-width: 650px)" srcset="./assets/signature-mobile.webp"/>
-  <img width="100%" src="./assets/signature-desktop.webp" alt="My avatar signs Abhishesh in cyan light on glass, then turns and makes a peace sign."/>
+  <source media="(max-width: 650px)" srcset="./assets/signature-compact.webp"/>
+  <img width="100%" src="./assets/signature-full-hd.webp" alt="My avatar signs Abhishesh in cyan light on glass, then turns and makes a peace sign."/>
 </picture>
 
 ## Me in ASCII
@@ -28,15 +28,13 @@
 
 ## Projects
 
-Choose a card to open its repository.
-
 <a href="https://github.com/abhi0874/DocRAG"><picture><source media="(max-width: 650px)" srcset="./assets/cart0-small.svg"/><img width="32%" src="./assets/cart0.svg" alt="DocRAG — Ask questions and open the exact passage in a PDF."/></picture></a>
 <a href="https://github.com/abhi0874/long-horizon-agent-harness"><picture><source media="(max-width: 650px)" srcset="./assets/cart1-small.svg"/><img width="32%" src="./assets/cart1.svg" alt="Horizon — Recover interrupted agent runs and replay them offline."/></picture></a>
 <a href="https://github.com/abhi0874/guardrail"><picture><source media="(max-width: 650px)" srcset="./assets/cart2-small.svg"/><img width="32%" src="./assets/cart2.svg" alt="Guardrail — Control which MCP tools an agent can use."/></picture></a>
 <br/>
 <a href="https://github.com/abhi0874/text-to-sql-engine"><picture><source media="(max-width: 650px)" srcset="./assets/cart3-small.svg"/><img width="32%" src="./assets/cart3.svg" alt="Text to SQL — Translate questions into checked PostgreSQL queries."/></picture></a>
 <a href="https://github.com/abhi0874/resolveflow-ai"><picture><source media="(max-width: 650px)" srcset="./assets/cart4-small.svg"/><img width="32%" src="./assets/cart4.svg" alt="ResolveFlow — Classify and route support tickets for human review."/></picture></a>
-<a href="https://github.com/abhi0874/Abhishesh-Portfolio"><picture><source media="(max-width: 650px)" srcset="./assets/cart5-small.svg"/><img width="32%" src="./assets/cart5.svg" alt="Portfolio — Explore the code behind my personal site."/></picture></a>
+<a href="https://github.com/abhi0874/VeloceWay-AI-Travel-Planner"><picture><source media="(max-width: 650px)" srcset="./assets/cart5-small.svg"/><img width="32%" src="./assets/cart5.svg" alt="VeloceWay — Build a day-by-day itinerary with travel options and costs."/></picture></a>
 
 [Browse all repositories →](https://github.com/abhi0874?tab=repositories)
 
@@ -46,9 +44,7 @@ Choose a card to open its repository.
 
 ## What I’m building
 
-<a href="https://horizon-walkthrough.vercel.app/"><img width="100%" src="./assets/quest.svg" alt="Horizon saves each step of an agent run so it can resume after interruption. Open the interactive walkthrough."/></a>
-
-Live demos &nbsp; · &nbsp; [DocRAG](https://docrag-demo.onrender.com/) &nbsp; · &nbsp; [Horizon](https://horizon-walkthrough.vercel.app/) &nbsp; · &nbsp; [Guardrail](https://guardrail-mcp-security-lab.vercel.app/)
+<img width="100%" src="./assets/orchestrator.svg" alt="Multi-Agent Orchestrator compares one agent with a supervised team on the same task and checks their final output."/>
 
 ## Contributions
 
@@ -58,25 +54,34 @@ Live demos &nbsp; · &nbsp; [DocRAG](https://docrag-demo.onrender.com/) &nbsp; �
 
 <img width="100%" src="./assets/snake.svg" alt="A golden snake visits each active day in my GitHub contribution calendar from the past year."/>
 
+<img width="100%" src="./assets/activity.svg" alt="Language distribution by code size across my public repositories and a breakdown of the past year’s GitHub activity."/>
+
+<sub>The skyline, snake and charts refresh daily from GitHub.</sub>
+
 ## Contact
 
 <img width="100%" src="./assets/end.svg" alt="Let’s build something together. Open to Bengaluru and remote roles from India."/>
 
 <br/>
 
-<a href="https://abhishesh-portfolio-web.vercel.app/"><img width="28%" alt="Portfolio" src="./assets/portfolio.svg"/></a>
-<a href="https://www.linkedin.com/in/abhishesh-ramadas-shet/"><img width="28%" alt="LinkedIn" src="./assets/linkedin.svg"/></a>
-<a href="https://github.com/abhi0874?tab=repositories"><img width="28%" alt="GitHub repositories" src="./assets/github.svg"/></a>
+<a href="mailto:abhishesh.shet@gmail.com"><img width="23%" alt="Email" src="./assets/email.svg"/></a>
+<a href="https://abhishesh-portfolio-web.vercel.app/"><img width="23%" alt="Portfolio" src="./assets/portfolio.svg"/></a>
+<a href="https://www.linkedin.com/in/abhishesh-ramadas-shet/"><img width="23%" alt="LinkedIn" src="./assets/linkedin.svg"/></a>
+<a href="https://github.com/abhi0874?tab=repositories"><img width="23%" alt="GitHub repositories" src="./assets/github.svg"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=abhi0874&amp;label=PROFILE%20VIEWS&amp;color=19756b&amp;style=for-the-badge" alt="Profile views"/>
 
 <details>
 <summary><b>How I made this profile</b></summary>
 
-I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. The signature loops as a WebP. I sampled the same clip to build the ASCII animation from colored letters and symbols.
+I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII animation uses colored letters and symbols sampled from the same clip.
 
-The project covers come from [my portfolio](https://github.com/abhi0874/Abhishesh-Portfolio). A [Python script](./scripts/city.py) draws the skyline, snake and milestones from my GitHub activity. A [scheduled workflow](./.github/workflows/city.yml) refreshes them daily.
+I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) draws the skyline, snake, activity charts and milestones from my GitHub activity. A [scheduled workflow](./.github/workflows/city.yml) refreshes them daily.
 
 Design inspiration from [Megha Mittal](https://github.com/Meghamittal0920). Icons from [Simple Icons](https://simpleicons.org/). [Font and icon licenses](./licenses/).
 
 </details>
+
+<sub>Thanks for playing.</sub>
 
 </div>

@@ -1,4 +1,9 @@
-"""Render the profile skyline from GitHub's contribution calendar."""
+"""Refresh the profile artwork from GitHub’s calendar and public repositories."""
+from base64 import b64encode
+from collections import Counter
+from datetime import datetime
+from html import escape
+import re
 import json
 import math
 from pathlib import Path
@@ -9,10 +14,17 @@ query = """
 {user(login:"abhi0874") {
   createdAt
   contributionsCollection {
+    totalCommitContributions totalPullRequestContributions
+    totalIssueContributions totalPullRequestReviewContributions totalRepositoryContributions
     contributionCalendar {totalContributions weeks {contributionDays {contributionCount}}}
   }
   repositories(privacy:PUBLIC, ownerAffiliations:OWNER, first:100) {
-    totalCount nodes {stargazerCount}
+    totalCount nodes {
+      name stargazerCount
+      languages(first: 50, orderBy: {field: SIZE, direction: DESC}) {
+        edges { size node { name } }
+      }
+    }
   }
 }}
 """
@@ -64,8 +76,6 @@ svg.append('<text class="label" x="1036" y="462" text-anchor="end">26 weeks · O
 Path('assets/city.svg').write_text('\n'.join(svg)+'\n')
 
 # Give every active day a stop on a continuous route through the yearly grid.
-from base64 import b64encode
-from datetime import datetime
 
 weeks = calendar["weeks"]
 active = []
@@ -109,8 +119,9 @@ font = Path('scripts/pixel.woff2').read_bytes()
 panel = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 376" width="1080" height="376">
 <style>@font-face{{font-family:Arcade;src:url(data:font/woff2;base64,{b64encode(font).decode()}) format("woff2")}}
 text{{font-family:Arial,sans-serif;fill:#f7f9fc;font-weight:700}}
+@keyframes win{{0%,100%{{opacity:.5}}8%,96%{{opacity:1}}}}
 @keyframes flash{{50%{{opacity:.36}}}}
-@media(prefers-reduced-motion:no-preference){{.spark{{animation:flash 2.4s infinite}}}}</style>
+@media(prefers-reduced-motion:no-preference){{.spark{{animation:flash 2.4s infinite}}.badge{{animation:win 9s ease-out infinite}}}}</style>
 <rect width="1080" height="376" rx="23" fill="#101719"/>
 <text x="40" y="58" style="font:21px Arcade,monospace;fill:#ffd389">TROPHY ROOM</text>
 <text x="1040" y="57" text-anchor="end" font-size="23" style="fill:#bbc9c8">GitHub milestones</text>'''
@@ -126,10 +137,86 @@ for i,(name,value,c,icon) in enumerate(items):
     x=33+i%3*342
     y=90+i//3*120
     size = 24 if len(str(value))>11 else 31
-    panel+=f'''<g transform="translate({x},{y})">
+    panel+=f'''<g class="badge" style="animation-delay:{i*.25}s" transform="translate({x},{y})">
     <rect width="328" height="107" rx="14" fill="{c}" fill-opacity=".05" stroke="{c}" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="{c}" stroke-width="2" class="spark" style="animation-delay:-{i*.35}s"/>
     <path d="{icon}" transform="translate(35 34) scale(1.65)" fill="none" stroke="{c}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
     <text x="104" y="42" font-size="23" style="fill:{c}">{name}</text><text x="104" y="79" font-size="{size}">{value}</text></g>'''
 panel += '<text x="540" y="355" text-anchor="middle" font-size="20" style="fill:#c4d1d1">Active days and best day cover the past 12 months.</text></svg>'
 Path("assets/trophies.svg").write_text(panel+'\n')
+
+# The card order follows the README, independently of GitHub's pin order.
+projects = [
+    "DocRAG", "long-horizon-agent-harness", "guardrail",
+    "text-to-sql-engine", "resolveflow-ai", "VeloceWay-AI-Travel-Planner",
+]
+counts = {repo["name"]: repo["stargazerCount"] for repo in repos["nodes"]}
+for index, project in enumerate(projects):
+    if project not in counts:
+        continue
+    card = Path(f"assets/cart{index}.svg")
+    updated, matches = re.subn(
+        r'(?<=id="stars">)\d+(?=</text>)', str(counts[project]), card.read_text()
+    )
+    if matches != 1:
+        raise ValueError(f"Expected one star count in {card}")
+    card.write_text(updated)
+
+# Draw language shares by code bytes and contribution counts on a logarithmic scale.
+languages = Counter()
+for repo in repos["nodes"]:
+    if repo["name"] != "abhi0874":
+        for edge in repo["languages"]["edges"]:
+            languages[edge["node"]["name"]] += edge["size"]
+total = sum(languages.values())
+shares = languages.most_common(4)
+remainder = total - sum(count for _, count in shares)
+if remainder:
+    shares.append(("Other", remainder))
+
+panel = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 386" width="1080" height="386">
+<style>text{font-family:Arial,sans-serif;fill:#f1f7f7;font-size:23px;font-weight:600}
+.title{font-size:29px}.caption{font-size:20px;fill:#c4d1d1;font-weight:400}</style>
+<rect width="1080" height="386" rx="23" fill="#101719"/>
+<path d="M540 36V350" stroke="#354548"/>
+<text class="title" x="35" y="53">Languages</text>
+<text class="title" x="577" y="53">GitHub activity</text>''']
+offset = 0
+palette = ['#61f6e7','#ffd389','#8ecaff','#fc957c','#95aaa9']
+for index,(label,size) in enumerate(shares):
+    fraction = size / total
+    color = palette[index]
+    y = 109+index*46
+    panel.append(f'''<circle cx="145" cy="201" r="87" fill="none" stroke="{color}" stroke-width="32"
+        transform="rotate(-90 145 201)" pathLength="100" stroke-dasharray="{fraction*100:.5f} 100"
+        stroke-dashoffset="{-offset:.5f}"/>
+    <circle cx="283" cy="{y-8}" r="7" fill="{color}"/>
+    <text x="301" y="{y}">{escape(label)}</text>
+    <text x="510" y="{y}" text-anchor="end">{fraction:.1%}</text>''')
+    offset += fraction * 100
+
+activity = user['contributionsCollection']
+metrics = [
+    ('Commits', 'totalCommitContributions'), ('Issues','totalIssueContributions'),
+    ('PRs','totalPullRequestContributions'), ('Reviews','totalPullRequestReviewContributions'),
+    ('Repos','totalRepositoryContributions')
+]
+values = [activity[key] for _,key in metrics]
+maximum = math.log1p(max(values + [1]))
+def point(index, radius):
+    angle = 2*math.pi*index/5
+    return f'{810+radius*math.sin(angle):.2f},{204-radius*math.cos(angle):.2f}'
+
+for radius in [25,50,75,100]:
+    polygon = ' '.join(point(i,radius) for i in range(5))
+    panel.append(f'<polygon points="{polygon}" fill="none" stroke="#52666c" stroke-dasharray="4 4"/>')
+for i, (label,_) in enumerate(metrics):
+    x,y,anchor = [(810,89,"middle"),(920,179,"start"),(883,307,"start"),
+                  (739,307,"end"),(700,179,"end")][i]
+    panel.append(f'<path d="M810 204L{point(i,100)}" stroke="#405158"/>')
+    panel.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}">{label} {values[i]}</text>')
+points = ' '.join(point(i, 100*math.log1p(n)/maximum) for i,n in enumerate(values))
+panel.append(f'<polygon points="{points}" stroke="#ffd389" stroke-width="4" fill="#ffd389" fill-opacity=".35"/>')
+panel.append('''<text x="35" y="358" class="caption">Public projects by code size</text>
+<text x="577" y="358" class="caption">Past 12 months · Log scale</text></svg>''')
+Path('assets/activity.svg').write_text('\n'.join(panel)+'\n')
