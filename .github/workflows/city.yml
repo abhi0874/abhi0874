@@ -1,0 +1,27 @@
+name: Refresh profile statistics
+on:
+  schedule:
+    - cron: "18 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-city
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Draw the city, milestones and snake
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/city.py
+      - name: Save changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/city.svg assets/trophies.svg assets/snake.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh contribution skyline"
+            git push
+          fi

@@ -1,0 +1,81 @@
+<div align="center">
+
+<a href="https://abhishesh-portfolio-web.vercel.app/"><img width="100%" src="./assets/intro.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development. Visit my portfolio."/></a>
+
+[Portfolio](https://abhishesh-portfolio-web.vercel.app/) &nbsp; · &nbsp; [Projects](#projects) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/abhishesh-ramadas-shet/)
+
+## About me
+
+<picture><source media="(max-width: 650px)" srcset="./assets/player-small.svg"/><img width="100%" src="./assets/player.svg" alt="Abhishesh Ramadas Shet, AI and ML graduate in India. I build AI tools you can verify. Open to roles in Bengaluru or remote from India."/></picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signature-still.webp"/>
+  <img width="100%" src="./assets/signature.webp" alt="My avatar signs Abhishesh in cyan light on glass, then turns and makes a peace sign."/>
+</picture>
+
+## Me in ASCII
+
+<img src="./assets/terminal.svg" width="100%" alt="My avatar drawn with text characters presents Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
+
+<sub>I turned frames from the signature animation into a portrait made entirely of text.</sub>
+
+## Skills
+
+<img src="./assets/skills.svg" width="100%" alt="Backend tools include Python, FastAPI, Flask and Git. I use Ollama, Gemini, PostgreSQL and SQLite for AI and data, plus React, Next.js, TypeScript and JavaScript for the web."/>
+
+## Projects
+
+Choose a card to open its repository.
+
+<a href="https://github.com/abhi0874/DocRAG"><picture><source media="(max-width: 650px)" srcset="./assets/cart0-small.svg"/><img width="32%" src="./assets/cart0.svg" alt="DocRAG — Ask questions and open the exact passage in a PDF."/></picture></a>
+<a href="https://github.com/abhi0874/long-horizon-agent-harness"><picture><source media="(max-width: 650px)" srcset="./assets/cart1-small.svg"/><img width="32%" src="./assets/cart1.svg" alt="Horizon — Recover interrupted agent runs and replay them offline."/></picture></a>
+<a href="https://github.com/abhi0874/guardrail"><picture><source media="(max-width: 650px)" srcset="./assets/cart2-small.svg"/><img width="32%" src="./assets/cart2.svg" alt="Guardrail — Control which MCP tools an agent can use."/></picture></a>
+<br/>
+<a href="https://github.com/abhi0874/text-to-sql-engine"><picture><source media="(max-width: 650px)" srcset="./assets/cart3-small.svg"/><img width="32%" src="./assets/cart3.svg" alt="Text to SQL — Translate questions into checked PostgreSQL queries."/></picture></a>
+<a href="https://github.com/abhi0874/resolveflow-ai"><picture><source media="(max-width: 650px)" srcset="./assets/cart4-small.svg"/><img width="32%" src="./assets/cart4.svg" alt="ResolveFlow — Classify and route support tickets for human review."/></picture></a>
+<a href="https://github.com/abhi0874/Abhishesh-Portfolio"><picture><source media="(max-width: 650px)" srcset="./assets/cart5-small.svg"/><img width="32%" src="./assets/cart5.svg" alt="Portfolio — Explore the code behind my personal site."/></picture></a>
+
+[Browse all repositories →](https://github.com/abhi0874?tab=repositories)
+
+## Achievements
+
+<img width="100%" src="./assets/trophies.svg" alt="GitHub milestones since November 2023, including public repositories, stars and active days."/>
+
+## What I’m building
+
+<a href="https://horizon-walkthrough.vercel.app/"><img width="100%" src="./assets/quest.svg" alt="Horizon saves each step of an agent run so it can resume after interruption. Open the interactive walkthrough."/></a>
+
+Live demos &nbsp; · &nbsp; [DocRAG](https://docrag-demo.onrender.com/) &nbsp; · &nbsp; [Horizon](https://horizon-walkthrough.vercel.app/) &nbsp; · &nbsp; [Guardrail](https://guardrail-mcp-security-lab.vercel.app/)
+
+## Contributions
+
+<img width="100%" src="./assets/city.svg" alt="A skyline of my last 26 weeks on GitHub. Each active day has a tower whose height reflects the number of contributions."/>
+
+<br/>
+
+<img width="100%" src="./assets/snake.svg" alt="A golden snake visits each active day in my GitHub contribution calendar from the past year."/>
+
+## Contact
+
+<img width="100%" src="./assets/end.svg" alt="Let’s build something together. Open to Bengaluru and remote roles from India."/>
+
+<br/>
+
+<a href="https://abhishesh-portfolio-web.vercel.app/"><img width="28%" alt="Portfolio" src="./assets/portfolio.svg"/></a>
+<a href="https://www.linkedin.com/in/abhishesh-ramadas-shet/"><img width="28%" alt="LinkedIn" src="./assets/linkedin.svg"/></a>
+<a href="https://github.com/abhi0874?tab=repositories"><img width="28%" alt="GitHub repositories" src="./assets/github.svg"/></a>
+
+<details>
+<summary><b>How I made this profile</b></summary>
+
+I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. The signature loops as a WebP. I sampled the same clip to build the ASCII animation from colored letters and symbols.
+
+The project covers come from [my portfolio](https://github.com/abhi0874/Abhishesh-Portfolio). A [Python script](./scripts/city.py) draws the skyline, snake and milestones from my GitHub activity. A [scheduled workflow](./.github/workflows/city.yml) refreshes them daily.
+
+Design inspiration from [Megha Mittal](https://github.com/Meghamittal0920). Icons from [Simple Icons](https://simpleicons.org/). [Font and icon licenses](./licenses/).
+
+</details>
+
+</div>
