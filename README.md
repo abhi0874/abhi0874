@@ -44,7 +44,7 @@
 
 ## What I’m building
 
-<img width="100%" src="./assets/orchestrator-solo.svg" alt="I’m building Multi-Agent Orchestrator on my own to compare how one AI agent and multiple AI agents handle the same task."/>
+<img width="100%" src="./assets/orchestrator-current.svg" alt="Multi-Agent Orchestrator compares the results of running the same task with one AI agent and with multiple AI agents."/>
 
 ## Contributions
 
@@ -60,14 +60,17 @@
 
 ## Contact
 
-<img width="100%" src="./assets/end.svg" alt="Let’s build something together. Open to Bengaluru and remote roles from India."/>
+<picture>
+  <source media="(max-width: 650px)" srcset="./assets/contact-mobile.svg"/>
+  <img width="100%" src="./assets/contact.svg" alt="My boy avatar at a laptop on a retro television. Contact me at abhishesh.shet@gmail.com, on LinkedIn or GitHub, or visit my portfolio."/>
+</picture>
+
+<a href="mailto:abhishesh.shet@gmail.com"><img width="24%" alt="Email" src="./assets/connect-email.svg"/></a>
+<a href="https://www.linkedin.com/in/abhishesh-ramadas-shet/"><img width="24%" alt="LinkedIn" src="./assets/connect-linkedin.svg"/></a>
+<a href="https://github.com/abhi0874?tab=repositories"><img width="24%" alt="GitHub repositories" src="./assets/connect-github.svg"/></a>
+<a href="https://abhishesh-portfolio-web.vercel.app/"><img width="24%" alt="Portfolio" src="./assets/connect-portfolio.svg"/></a>
 
 <br/>
-
-<a href="mailto:abhishesh.shet@gmail.com"><img width="23%" alt="Email" src="./assets/email.svg"/></a>
-<a href="https://abhishesh-portfolio-web.vercel.app/"><img width="23%" alt="Portfolio" src="./assets/portfolio.svg"/></a>
-<a href="https://www.linkedin.com/in/abhishesh-ramadas-shet/"><img width="23%" alt="LinkedIn" src="./assets/linkedin.svg"/></a>
-<a href="https://github.com/abhi0874?tab=repositories"><img width="23%" alt="GitHub repositories" src="./assets/github.svg"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=abhi0874&amp;label=PROFILE%20VIEWS&amp;color=19756b&amp;style=for-the-badge" alt="Profile views"/>
 
