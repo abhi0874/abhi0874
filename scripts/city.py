@@ -162,10 +162,10 @@ for index, project in enumerate(projects):
         raise ValueError(f"Expected one star count in {card}")
     card.write_text(updated)
 
-# Draw language shares by code bytes and contribution counts on a logarithmic scale.
+# Use GitHub's language bytes for the projects shown in the cards.
 languages = Counter()
 for repo in repos["nodes"]:
-    if repo["name"] != "abhi0874":
+    if repo["name"] in projects:
         for edge in repo["languages"]["edges"]:
             languages[edge["node"]["name"]] += edge["size"]
 total = sum(languages.values())
@@ -181,6 +181,8 @@ panel = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 386" width
 <path d="M540 36V350" stroke="#354548"/>
 <text class="title" x="35" y="53">Languages</text>
 <text class="title" x="577" y="53">GitHub activity</text>''']
+if not shares:
+    panel.append('<text x="35" y="110">No language data available</text>')
 offset = 0
 palette = ['#61f6e7','#ffd389','#8ecaff','#fc957c','#95aaa9']
 for index,(label,size) in enumerate(shares):
@@ -217,6 +219,6 @@ for i, (label,_) in enumerate(metrics):
     panel.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}">{label} {values[i]}</text>')
 points = ' '.join(point(i, 100*math.log1p(n)/maximum) for i,n in enumerate(values))
 panel.append(f'<polygon points="{points}" stroke="#ffd389" stroke-width="4" fill="#ffd389" fill-opacity=".35"/>')
-panel.append('''<text x="35" y="358" class="caption">Public projects by code size</text>
+panel.append('''<text x="35" y="358" class="caption">Featured projects by code size</text>
 <text x="577" y="358" class="caption">Past 12 months · Log scale</text></svg>''')
 Path('assets/activity.svg').write_text('\n'.join(panel)+'\n')

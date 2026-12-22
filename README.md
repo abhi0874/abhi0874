@@ -54,7 +54,7 @@
 
 <img width="100%" src="./assets/snake.svg" alt="A golden snake visits each active day in my GitHub contribution calendar from the past year."/>
 
-<img width="100%" src="./assets/activity.svg" alt="Language distribution by code size across my public repositories and a breakdown of the past year’s GitHub activity."/>
+<img width="100%" src="./assets/activity.svg" alt="Language distribution by code size across my featured projects and a breakdown of the past year’s GitHub activity."/>
 
 <sub>The skyline, snake and charts refresh daily from GitHub.</sub>
 
@@ -79,7 +79,7 @@
 
 I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII animation uses colored letters and symbols sampled from the same clip.
 
-I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) draws the skyline, snake, activity charts and milestones from my GitHub activity. A [scheduled workflow](./.github/workflows/city.yml) refreshes them daily.
+I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) draws the skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A [scheduled workflow](./.github/workflows/city.yml) refreshes the graphics daily.
 
 Design inspiration from [Megha Mittal](https://github.com/Meghamittal0920). Icons from [Simple Icons](https://simpleicons.org/). [Font and icon licenses](./licenses/).
 
