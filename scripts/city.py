@@ -222,3 +222,54 @@ panel.append(f'<polygon points="{points}" stroke="#ffd389" stroke-width="4" fill
 panel.append('''<text x="35" y="358" class="caption">Featured projects by code size</text>
 <text x="577" y="358" class="caption">Past 12 months · Log scale</text></svg>''')
 Path('assets/activity.svg').write_text('\n'.join(panel)+'\n')
+
+
+def update_about_card(filename, x, y, width, label_size):
+    """Keep the finished number visible if the viewer disables animation."""
+    metrics = [
+        ("GitHub since", since.year),
+        ("Public repos", repos["totalCount"]),
+        ("Stars earned", stars),
+        ("Commits · 1 yr", user["contributionsCollection"]["totalCommitContributions"]),
+    ]
+    parts = ["<!-- statistics -->"]
+    for index, (label, number) in enumerate(metrics):
+        left = x + index * (width + 10)
+        middle = width / 2
+        parts.append(f'<g transform="translate({left} {y})">')
+        parts.append(f'<rect width="{width}" height="96" rx="13" fill="#0b1317" stroke="#314244"/>')
+        parts.append(f'<text x="{middle}" y="29" fill="#c4d1d1" font-family="G,sans-serif" '
+                     f'font-size="{label_size}" text-anchor="middle">{label}</text>')
+        parts.append(f'<clipPath id="value{index}"><rect y="39" width="{width}" height="48"/></clipPath>')
+        parts.append(f'<g clip-path="url(#value{index})">')
+        if index == 0:
+            numbers = [number]
+            parts.append('<g>')
+        else:
+            numbers = [round(number * (1 - (1 - step / 8) ** 2)) for step in range(9)]
+            parts.append('<g class="digits">')
+        for step, value in enumerate(reversed(numbers)):
+            parts.append(f'<text x="{middle}" y="{76 - 48*step}" fill="#faf8f1" '
+                         f'font-family="G,sans-serif" font-size="41" text-anchor="middle">{value}</text>')
+        parts.append('</g></g></g>')
+    parts.append("<!-- /statistics -->")
+    path = Path("assets", filename)
+    original = path.read_text()
+    updated, count = re.subn("<!-- statistics -->.*?<!-- /statistics -->",
+                             "\n".join(parts), original, flags=re.DOTALL)
+    if count != 1:
+        raise ValueError(f"Expected one statistics section in {filename}")
+    if updated != original:
+        path.write_text(updated)
+
+
+update_about_card("about.svg", x=415, y=385, width=151, label_size=19)
+update_about_card("about-mobile.svg", x=31, y=587, width=159, label_size=21)
+
+
+# Some browsers ignore reduced-motion media queries inside embedded SVG images.
+# Serve explicit stills through the README picture elements instead.
+for artwork in ("chalkboard", "about", "about-mobile"):
+    animated = Path("assets", f"{artwork}.svg").read_text()
+    still = animated.replace("</defs>", "<style>*{animation:none!important}</style></defs>", 1)
+    Path("assets", f"{artwork}-still.svg").write_text(still)

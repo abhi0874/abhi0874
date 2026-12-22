@@ -1,12 +1,17 @@
 <div align="center">
 
-<a href="https://abhishesh-portfolio-web.vercel.app/"><img width="100%" src="./assets/intro.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development. Visit my portfolio."/></a>
+<a href="https://abhishesh-portfolio-web.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/chalkboard-still.svg"/><img width="100%" src="./assets/chalkboard.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development. Visit my portfolio."/></picture></a>
 
 [Portfolio](https://abhishesh-portfolio-web.vercel.app/) &nbsp; · &nbsp; [Projects](#projects) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/abhishesh-ramadas-shet/)
 
 ## About me
 
-<picture><source media="(max-width: 650px)" srcset="./assets/player-small.svg"/><img width="100%" src="./assets/player.svg" alt="Abhishesh Ramadas Shet, AI and ML graduate in India. I build AI tools you can verify. Open to roles in Bengaluru or remote from India."/></picture>
+<picture>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/about-mobile-still.svg"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/about-still.svg"/>
+  <source media="(max-width: 650px)" srcset="./assets/about-mobile.svg"/>
+  <img width="100%" src="./assets/about.svg" alt="Abhishesh Ramadas Shet, AI and ML graduate in India. I build AI tools you can verify. Check a PDF citation, inspect a SQL query or replay an agent run. Open to roles in Bengaluru or remote from India."/>
+</picture>
 
 <br/>
 
@@ -79,7 +84,7 @@
 
 I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII animation uses colored letters and symbols sampled from the same clip.
 
-I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) draws the skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A [scheduled workflow](./.github/workflows/city.yml) refreshes the graphics daily.
+I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A [scheduled workflow](./.github/workflows/city.yml) refreshes the graphics daily.
 
 Design inspiration from [Megha Mittal](https://github.com/Meghamittal0920). Icons from [Simple Icons](https://simpleicons.org/). [Font and icon licenses](./licenses/).
 
