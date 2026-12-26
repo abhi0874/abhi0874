@@ -1,10 +1,8 @@
 <div align="center">
 
-<a href="https://abhishesh-portfolio-web.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/chalkboard-still.svg"/><img width="100%" src="./assets/chalkboard.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development. Visit my portfolio."/></picture></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/chalkboard-still.svg"/><img width="100%" src="./assets/chalkboard.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development."/></picture>
 
-<a href="https://abhishesh-portfolio-web.vercel.app/"><picture><source media="(max-width: 480px)" srcset="./assets/pill-portfolio-mobile.svg"/><img src="./assets/pill-portfolio.svg" alt="Portfolio"/></picture></a>
 <a href="#projects"><picture><source media="(max-width: 480px)" srcset="./assets/pill-projects-mobile.svg"/><img src="./assets/pill-projects.svg" alt="Projects"/></picture></a>
-<a href="https://www.linkedin.com/in/abhishesh-ramadas-shet/"><picture><source media="(max-width: 480px)" srcset="./assets/pill-linkedin-mobile.svg"/><img src="./assets/pill-linkedin.svg" alt="LinkedIn"/></picture></a>
 
 ## About me
 
