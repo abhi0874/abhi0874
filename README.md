@@ -19,7 +19,7 @@
 
 - I’m an **AI engineer** and a graduate in **Artificial Intelligence and Machine Learning**. I love turning complex problems into tools people can use.
 - I build **web and mobile apps** and **AI tools**, from the interface to the backend. I care about thoughtful design and reliable engineering.
-- My projects help people find answers in documents, navigate a campus, and connect with local makers.
+- My **AI projects** help people find information, automate repetitive tasks, and make informed decisions.
 - I use **ChatGPT, Gemini, and Claude** to explore ideas and build faster. I review and test what I ship, and every project gives me something new to learn.
 
 </div>
@@ -33,8 +33,8 @@
 ## Me in ASCII
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ascii-portrait-warm-still.svg"/>
-  <img src="./assets/ascii-portrait-warm.svg" width="100%" alt="My avatar smiles with his head tilted right and points with both index fingers toward Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ascii-portrait-balanced-still.svg"/>
+  <img src="./assets/ascii-portrait-balanced.svg" width="100%" alt="My avatar smiles with his head tilted right and points with both index fingers toward Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
 </picture>
 
 <em>My avatar and all six icons are drawn with letters and symbols.</em>
