@@ -2,7 +2,9 @@
 
 <a href="https://abhishesh-portfolio-web.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/chalkboard-still.svg"/><img width="100%" src="./assets/chalkboard.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development. Visit my portfolio."/></picture></a>
 
-[Portfolio](https://abhishesh-portfolio-web.vercel.app/) &nbsp; · &nbsp; [Projects](#projects) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/abhishesh-ramadas-shet/)
+<a href="https://abhishesh-portfolio-web.vercel.app/"><picture><source media="(max-width: 480px)" srcset="./assets/pill-portfolio-mobile.svg"/><img src="./assets/pill-portfolio.svg" alt="Portfolio"/></picture></a>
+<a href="#projects"><picture><source media="(max-width: 480px)" srcset="./assets/pill-projects-mobile.svg"/><img src="./assets/pill-projects.svg" alt="Projects"/></picture></a>
+<a href="https://www.linkedin.com/in/abhishesh-ramadas-shet/"><picture><source media="(max-width: 480px)" srcset="./assets/pill-linkedin-mobile.svg"/><img src="./assets/pill-linkedin.svg" alt="LinkedIn"/></picture></a>
 
 ## About me
 
@@ -53,7 +55,7 @@
 <a href="https://github.com/abhi0874/resolveflow-ai"><picture><source media="(max-width: 650px)" srcset="./assets/cart4-small.svg"/><img width="32%" src="./assets/cart4.svg" alt="ResolveFlow — Classify and route support tickets for human review."/></picture></a>
 <a href="https://github.com/abhi0874/VeloceWay-AI-Travel-Planner"><picture><source media="(max-width: 650px)" srcset="./assets/cart5-small.svg"/><img width="32%" src="./assets/cart5.svg" alt="VeloceWay — Build a day-by-day itinerary with travel options and costs."/></picture></a>
 
-[Browse all repositories →](https://github.com/abhi0874?tab=repositories)
+<a href="https://github.com/abhi0874?tab=repositories"><img src="./assets/pill-repositories.svg" alt="Browse all repositories →"/></a>
 
 ## Achievements
 
@@ -96,9 +98,9 @@
 
 I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII portrait and skill icons use colored SVG text. CSS animates the wink, breathing, hair and skill changes.
 
-I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A [scheduled workflow](./.github/workflows/city.yml) refreshes the graphics daily.
+I used the cover art from my portfolio for the project cards. A <a href="./scripts/city.py"><img src="./assets/pill-script.svg" alt="Python script"/></a> updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A <a href="./.github/workflows/city.yml"><img src="./assets/pill-workflow.svg" alt="scheduled workflow"/></a> refreshes the graphics daily.
 
-Design inspiration from [Megha Mittal](https://github.com/Meghamittal0920). Icons from [Simple Icons](https://simpleicons.org/). [Font and icon licenses](./licenses/).
+Design inspiration from <a href="https://github.com/Meghamittal0920"><img src="./assets/pill-inspiration.svg" alt="Megha Mittal"/></a>. Icons from <a href="https://simpleicons.org/"><img src="./assets/pill-icons.svg" alt="Simple Icons"/></a>. <a href="./licenses/"><img src="./assets/pill-licenses.svg" alt="Font and icon licenses"/></a>.
 
 </details>
 
