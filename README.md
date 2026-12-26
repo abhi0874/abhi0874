@@ -33,8 +33,8 @@
 ## Me in ASCII
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skills-portrait-still.svg"/>
-  <img src="./assets/skills-portrait.svg" width="100%" alt="My smiling avatar tilts his head left, winks and points with both index fingers toward Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ascii-avatar-still.svg"/>
+  <img src="./assets/ascii-avatar.svg" width="100%" alt="My avatar smiles with his head tilted left and points with both index fingers toward Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
 </picture>
 
 <em>My avatar and all six icons are drawn with letters and symbols.</em>
@@ -94,7 +94,7 @@
 <details>
 <summary><b>How I made this profile</b></summary>
 
-I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII portrait and skill icons use colored SVG text. CSS animates the hair, breathing and skill changes.
+I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII portrait and skill icons use colored SVG text. CSS animates the wink, breathing, hair and skill changes.
 
 I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A [scheduled workflow](./.github/workflows/city.yml) refreshes the graphics daily.
 
