@@ -40,7 +40,7 @@
 <polygon points="810.00,129.00 881.33,180.82 854.08,264.68 765.92,264.68 738.67,180.82" fill="none" stroke="#52666c" stroke-dasharray="4 4"/>
 <polygon points="810.00,104.00 905.11,173.10 868.78,284.90 751.22,284.90 714.89,173.10" fill="none" stroke="#52666c" stroke-dasharray="4 4"/>
 <path d="M810 204L810.00,104.00" stroke="#405158"/>
-<text x="810" y="89" text-anchor="middle">Commits 76</text>
+<text x="810" y="89" text-anchor="middle">Commits 77</text>
 <path d="M810 204L905.11,173.10" stroke="#405158"/>
 <text x="920" y="179" text-anchor="start">Issues 0</text>
 <path d="M810 204L868.78,284.90" stroke="#405158"/>
@@ -49,6 +49,6 @@
 <text x="739" y="307" text-anchor="end">Reviews 0</text>
 <path d="M810 204L714.89,173.10" stroke="#405158"/>
 <text x="700" y="179" text-anchor="end">Repos 12</text>
-<polygon points="810.00,104.00 810.00,204.00 847.52,255.64 810.00,204.00 753.84,185.75" stroke="#ffd389" stroke-width="4" fill="#ffd389" fill-opacity=".35"/>
+<polygon points="810.00,104.00 810.00,204.00 847.41,255.49 810.00,204.00 754.01,185.81" stroke="#ffd389" stroke-width="4" fill="#ffd389" fill-opacity=".35"/>
 <text x="35" y="358" class="caption">Featured projects by code size</text>
 <text x="577" y="358" class="caption">Past 12 months · Log scale</text></svg>
