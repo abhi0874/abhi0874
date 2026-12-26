@@ -71,14 +71,14 @@
 <clipPath id="value3"><rect y="39" width="166" height="48"/></clipPath>
 <g clip-path="url(#value3)">
 <g class="digits">
-<text x="83.0" y="76" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">77</text>
-<text x="83.0" y="28" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">76</text>
-<text x="83.0" y="-20" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">72</text>
-<text x="83.0" y="-68" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">66</text>
-<text x="83.0" y="-116" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">58</text>
-<text x="83.0" y="-164" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">47</text>
-<text x="83.0" y="-212" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">34</text>
-<text x="83.0" y="-260" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">18</text>
+<text x="83.0" y="76" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">80</text>
+<text x="83.0" y="28" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">79</text>
+<text x="83.0" y="-20" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">75</text>
+<text x="83.0" y="-68" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">69</text>
+<text x="83.0" y="-116" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">60</text>
+<text x="83.0" y="-164" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">49</text>
+<text x="83.0" y="-212" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">35</text>
+<text x="83.0" y="-260" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">19</text>
 <text x="83.0" y="-308" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">0</text>
 </g></g></g>
 <!-- /statistics --></g></svg>
