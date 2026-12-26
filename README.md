@@ -10,10 +10,19 @@
   <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/about-mobile-still.svg"/>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/about-still.svg"/>
   <source media="(max-width: 650px)" srcset="./assets/about-mobile.svg"/>
-  <img width="100%" src="./assets/about.svg" alt="Abhishesh Ramadas Shet, AI and ML graduate in India. I build AI tools you can verify. Check a PDF citation, inspect a SQL query or replay an agent run. Open to roles in Bengaluru or remote from India."/>
+  <img width="100%" src="./assets/about.svg" alt="Abhishesh Ramadas Shet · AI Engineer · AI Builder · Problem Solver. Open to roles in Bengaluru or remote from India."/>
 </picture>
 
 <br/>
+
+<div align="left">
+
+- I’m an **AI engineer** and a graduate in **Artificial Intelligence and Machine Learning**. I love turning complex problems into tools people can use.
+- I build **web and mobile apps** and **AI tools**, from the interface to the backend. I care about thoughtful design and reliable engineering.
+- My projects help people find answers in documents, navigate a campus, and connect with local makers.
+- I use **ChatGPT, Gemini, and Claude** to explore ideas and build faster. I review and test what I ship, and every project gives me something new to learn.
+
+</div>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signature-poster.webp"/>
@@ -23,9 +32,12 @@
 
 ## Me in ASCII
 
-<img src="./assets/terminal.svg" width="100%" alt="My avatar drawn with text characters presents Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pointing-still.svg"/>
+  <img src="./assets/pointing.svg" width="100%" alt="My smiling avatar tilts his head left, winks and points with both index fingers toward Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
+</picture>
 
-<sub>I turned frames from the signature animation into a portrait made entirely of text.</sub>
+<em>My avatar and all six icons are drawn with letters and symbols.</em>
 
 ## Skills
 
@@ -82,7 +94,7 @@
 <details>
 <summary><b>How I made this profile</b></summary>
 
-I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII animation uses colored letters and symbols sampled from the same clip.
+I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII portrait and skill icons use colored SVG text. CSS animates the hair, breathing and skill changes.
 
 I used the cover art from my portfolio for the project cards. A [Python script](./scripts/city.py) updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A [scheduled workflow](./.github/workflows/city.yml) refreshes the graphics daily.
 

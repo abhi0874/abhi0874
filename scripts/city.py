@@ -263,8 +263,8 @@ def update_about_card(filename, x, y, width, label_size):
         path.write_text(updated)
 
 
-update_about_card("about.svg", x=415, y=385, width=151, label_size=19)
-update_about_card("about-mobile.svg", x=31, y=587, width=159, label_size=21)
+update_about_card("about.svg", x=352, y=290, width=166, label_size=19)
+update_about_card("about-mobile.svg", x=31, y=505, width=159, label_size=21)
 
 
 # Some browsers ignore reduced-motion media queries inside embedded SVG images.
