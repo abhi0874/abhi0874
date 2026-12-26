@@ -33,8 +33,8 @@
 ## Me in ASCII
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/pointing-still.svg"/>
-  <img src="./assets/pointing.svg" width="100%" alt="My smiling avatar tilts his head left, winks and points with both index fingers toward Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skills-portrait-still.svg"/>
+  <img src="./assets/skills-portrait.svg" width="100%" alt="My smiling avatar tilts his head left, winks and points with both index fingers toward Python, FastAPI, PostgreSQL, TypeScript, React and Git."/>
 </picture>
 
 <em>My avatar and all six icons are drawn with letters and symbols.</em>
