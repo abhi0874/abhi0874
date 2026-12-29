@@ -3,6 +3,7 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/chalkboard-still.svg"/><img width="100%" src="./assets/chalkboard.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development."/></picture>
 
 <a href="#projects"><picture><source media="(max-width: 480px)" srcset="./assets/pill-projects-mobile.svg"/><img src="./assets/pill-projects.svg" alt="Projects"/></picture></a>
+<a href="https://abhi0874.github.io/multi-agent-orchestrator-case-study/"><picture><source media="(max-width: 480px)" srcset="./assets/pill-mao-mobile.svg"/><img src="./assets/pill-mao.svg" alt="Try the Multi-Agent Orchestrator live demo"/></picture></a>
 
 ## About me
 
@@ -45,6 +46,17 @@
 
 ## Projects
 
+<a href="https://abhi0874.github.io/multi-agent-orchestrator-case-study/"><img width="100%" src="./assets/orchestrator-current.svg" alt="Multi-Agent Orchestrator — Try the interactive checklist workspace."/></a>
+
+**[Multi-Agent Orchestrator](https://github.com/abhi0874/multi-agent-orchestrator-case-study)** turns task notes into a Markdown checklist and checks every line before download. Try it without a key or use your own OpenRouter account for live AI.
+
+I gave Liquid LFM3 two tasks, Wednesday first and Monday second. The writer kept that order. With a supervisor, Monday came first. I verified that only the order changed.
+
+<a href="https://abhi0874.github.io/multi-agent-orchestrator-case-study/"><picture><source media="(max-width: 480px)" srcset="./assets/pill-mao-mobile.svg"/><img src="./assets/pill-mao.svg" alt="Try the Multi-Agent Orchestrator live demo"/></picture></a>
+<a href="https://github.com/abhi0874/multi-agent-orchestrator-case-study#live-results"><picture><source media="(max-width: 480px)" srcset="./assets/pill-results-mobile.svg"/><img src="./assets/pill-results.svg" alt="View verified results and code on GitHub"/></picture></a>
+
+### More projects
+
 <a href="https://github.com/abhi0874/DocRAG"><picture><source media="(max-width: 650px)" srcset="./assets/cart0-small.svg"/><img width="32%" src="./assets/cart0.svg" alt="DocRAG — Ask questions and open the exact passage in a PDF."/></picture></a>
 <a href="https://github.com/abhi0874/long-horizon-agent-harness"><picture><source media="(max-width: 650px)" srcset="./assets/cart1-small.svg"/><img width="32%" src="./assets/cart1.svg" alt="Horizon — Recover interrupted agent runs and replay them offline."/></picture></a>
 <a href="https://github.com/abhi0874/guardrail"><picture><source media="(max-width: 650px)" srcset="./assets/cart2-small.svg"/><img width="32%" src="./assets/cart2.svg" alt="Guardrail — Control which MCP tools an agent can use."/></picture></a>
@@ -58,10 +70,6 @@
 ## Achievements
 
 <img width="100%" src="./assets/trophies.svg" alt="GitHub milestones since November 2023, including public repositories, stars and active days."/>
-
-## What I’m building
-
-<img width="100%" src="./assets/orchestrator-current.svg" alt="Multi-Agent Orchestrator compares the results of running the same task with one AI agent and with multiple AI agents."/>
 
 ## Contributions
 
@@ -96,7 +104,7 @@
 
 I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII portrait and skill icons use colored SVG text. CSS animates the wink, breathing, hair and skill changes.
 
-I used the cover art from my portfolio for the project cards. A <a href="./scripts/city.py"><img src="./assets/pill-script.svg" alt="Python script"/></a> updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the repositories shown under Projects. A <a href="./.github/workflows/city.yml"><img src="./assets/pill-workflow.svg" alt="scheduled workflow"/></a> refreshes the graphics daily.
+I used the cover art from my portfolio for the project cards. A <a href="./scripts/city.py"><img src="./assets/pill-script.svg" alt="Python script"/></a> updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the six cards under More projects. A <a href="./.github/workflows/city.yml"><img src="./assets/pill-workflow.svg" alt="scheduled workflow"/></a> refreshes the graphics daily.
 
 Design inspiration from <a href="https://github.com/Meghamittal0920"><img src="./assets/pill-inspiration.svg" alt="Megha Mittal"/></a>. Icons from <a href="https://simpleicons.org/"><img src="./assets/pill-icons.svg" alt="Simple Icons"/></a>. <a href="./licenses/"><img src="./assets/pill-licenses.svg" alt="Font and icon licenses"/></a>.
 
