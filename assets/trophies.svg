@@ -18,7 +18,7 @@ text{font-family:Arial,sans-serif;fill:#f7f9fc;font-weight:700}
     <rect width="328" height="107" rx="14" fill="#ffd389" fill-opacity=".05" stroke="#ffd389" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#ffd389" stroke-width="2" class="spark" style="animation-delay:-0.7s"/>
     <path d="M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z" transform="translate(35 34) scale(1.65)" fill="none" stroke="#ffd389" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="104" y="42" font-size="23" style="fill:#ffd389">Stars earned</text><text x="104" y="79" font-size="31">24</text></g><g class="badge" style="animation-delay:0.75s" transform="translate(33,210)">
+    <text x="104" y="42" font-size="23" style="fill:#ffd389">Stars earned</text><text x="104" y="79" font-size="31">25</text></g><g class="badge" style="animation-delay:0.75s" transform="translate(33,210)">
     <rect width="328" height="107" rx="14" fill="#99e4ab" fill-opacity=".05" stroke="#99e4ab" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#99e4ab" stroke-width="2" class="spark" style="animation-delay:-1.0499999999999998s"/>
     <path d="M2 14h5l3-9 4 15 3-9 2 3h3" transform="translate(35 34) scale(1.65)" fill="none" stroke="#99e4ab" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
@@ -30,4 +30,4 @@ text{font-family:Arial,sans-serif;fill:#f7f9fc;font-weight:700}
     <rect width="328" height="107" rx="14" fill="#ffcf89" fill-opacity=".05" stroke="#ffcf89" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#ffcf89" stroke-width="2" class="spark" style="animation-delay:-1.75s"/>
     <path d="M5 10h14v11H5ZM8 10V7a4 4 0 0 1 8 0v3m-4 4v3" transform="translate(35 34) scale(1.65)" fill="none" stroke="#ffcf89" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="104" y="42" font-size="23" style="fill:#ffcf89">Next milestone</text><text x="104" y="79" font-size="31">25 stars</text></g><text x="540" y="355" text-anchor="middle" font-size="20" style="fill:#c4d1d1">Active days and best day cover the past 12 months.</text></svg>
+    <text x="104" y="42" font-size="23" style="fill:#ffcf89">Next milestone</text><text x="104" y="79" font-size="31">50 stars</text></g><text x="540" y="355" text-anchor="middle" font-size="20" style="fill:#c4d1d1">Active days and best day cover the past 12 months.</text></svg>
