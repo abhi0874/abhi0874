@@ -7,10 +7,10 @@
 ## About me
 
 <picture>
-  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/counters/about-mobile-still-23-27-99.svg"/>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/counters/about-still-23-27-99.svg"/>
-  <source media="(max-width: 650px)" srcset="./assets/counters/about-mobile-23-27-99.svg"/>
-  <img width="100%" src="./assets/counters/about-23-27-99.svg" alt="Abhishesh Ramadas Shet · AI Engineer · AI Builder · Problem Solver. Open to roles in Bengaluru or remote from India."/>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/counters/about-mobile-still-23-27-100.svg"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/counters/about-still-23-27-100.svg"/>
+  <source media="(max-width: 650px)" srcset="./assets/counters/about-mobile-23-27-100.svg"/>
+  <img width="100%" src="./assets/counters/about-23-27-100.svg" alt="Abhishesh Ramadas Shet · AI Engineer · AI Builder · Problem Solver. Open to roles in Bengaluru or remote from India."/>
 </picture>
 
 <br/>
