@@ -3,15 +3,14 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/chalkboard-still.svg"/><img width="100%" src="./assets/chalkboard.svg" alt="Hi, I’m Abhishesh. AI and machine learning, Python and backend development."/></picture>
 
 <a href="#projects"><picture><source media="(max-width: 480px)" srcset="./assets/pill-projects-mobile.svg"/><img src="./assets/pill-projects.svg" alt="Projects"/></picture></a>
-<a href="https://abhi0874.github.io/multi-agent-orchestrator-case-study/"><picture><source media="(max-width: 480px)" srcset="./assets/pill-mao-mobile.svg"/><img src="./assets/pill-mao.svg" alt="Try the Multi-Agent Orchestrator live demo"/></picture></a>
 
 ## About me
 
 <picture>
-  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/about-mobile-still.svg"/>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/about-still.svg"/>
-  <source media="(max-width: 650px)" srcset="./assets/about-mobile.svg"/>
-  <img width="100%" src="./assets/about.svg" alt="Abhishesh Ramadas Shet · AI Engineer · AI Builder · Problem Solver. Open to roles in Bengaluru or remote from India."/>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/counters/about-mobile-still-23-27-99.svg"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/counters/about-still-23-27-99.svg"/>
+  <source media="(max-width: 650px)" srcset="./assets/counters/about-mobile-23-27-99.svg"/>
+  <img width="100%" src="./assets/counters/about-23-27-99.svg" alt="Abhishesh Ramadas Shet · AI Engineer · AI Builder · Problem Solver. Open to roles in Bengaluru or remote from India."/>
 </picture>
 
 <br/>
@@ -81,7 +80,7 @@ I gave Liquid LFM3 two tasks, Wednesday first and Monday second. The writer kept
 
 <img width="100%" src="./assets/activity.svg" alt="Language distribution by code size across my featured projects and a breakdown of the past year’s GitHub activity."/>
 
-<sub>The skyline, snake and charts refresh daily from GitHub.</sub>
+<sub>GitHub Actions refreshes the skyline, snake and charts automatically.</sub>
 
 ## Contact
 
@@ -104,7 +103,7 @@ I gave Liquid LFM3 two tasks, Wednesday first and Monday second. The writer kept
 
 I animated the chalk strokes with SVG paths and used Google Flow to bring my avatar to life. I upscaled the clip in Adobe Firefly and exported looping WebP versions for desktop and mobile. The ASCII portrait and skill icons use colored SVG text. CSS animates the wink, breathing, hair and skill changes.
 
-I used the cover art from my portfolio for the project cards. A <a href="./scripts/city.py"><img src="./assets/pill-script.svg" alt="Python script"/></a> updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the six cards under More projects. A <a href="./.github/workflows/city.yml"><img src="./assets/pill-workflow.svg" alt="scheduled workflow"/></a> refreshes the graphics daily.
+I used the cover art from my portfolio for the project cards. A <a href="./scripts/city.py"><img src="./assets/pill-script.svg" alt="Python script"/></a> updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the six cards under More projects. A <a href="./.github/workflows/city.yml"><img src="./assets/pill-workflow.svg" alt="scheduled workflow"/></a> runs on pushes and new stars here, with checks scheduled every five minutes for changes elsewhere. GitHub can delay those checks. The About card counts my public repositories, their stars and my public commits over the past 365 days.
 
 Design inspiration from <a href="https://github.com/Meghamittal0920"><img src="./assets/pill-inspiration.svg" alt="Megha Mittal"/></a>. Icons from <a href="https://simpleicons.org/"><img src="./assets/pill-icons.svg" alt="Simple Icons"/></a>. <a href="./licenses/"><img src="./assets/pill-licenses.svg" alt="Font and icon licenses"/></a>.
 

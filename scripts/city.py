@@ -1,7 +1,7 @@
 """Refresh the profile artwork from GitHub’s calendar and public repositories."""
 from base64 import b64encode
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from html import escape
 import re
 import json
@@ -10,25 +10,99 @@ from pathlib import Path
 import random
 import subprocess
 
+# Only the profile owner's public repositories enter the star and repo totals.
+ACCOUNT_ID = "U_kgDOCQrw9g"
+end = datetime.now(timezone.utc).replace(microsecond=0)
+start = end - timedelta(days=365)
 query = """
-{user(login:"abhi0874") {
-  createdAt
-  contributionsCollection {
-    totalCommitContributions totalPullRequestContributions
-    totalIssueContributions totalPullRequestReviewContributions totalRepositoryContributions
-    contributionCalendar {totalContributions weeks {contributionDays {contributionCount}}}
-  }
-  repositories(privacy:PUBLIC, ownerAffiliations:OWNER, first:100) {
-    totalCount nodes {
-      name stargazerCount
-      languages(first: 50, orderBy: {field: SIZE, direction: DESC}) {
-        edges { size node { name } }
+query($after: String, $author: ID!, $since: GitTimestamp!, $until: GitTimestamp!,
+      $fromDate: DateTime!, $toDate: DateTime!) {
+  user(login:"abhi0874") {
+    id createdAt
+    annual: contributionsCollection(from:$fromDate, to:$toDate) {
+      commitContributionsByRepository(maxRepositories:100) {
+        repository { id visibility }
+        contributions(first:1) { totalCount }
+      }
+    }
+    contributionsCollection {
+      totalPullRequestContributions totalIssueContributions
+      totalPullRequestReviewContributions totalRepositoryContributions
+      contributionCalendar {totalContributions weeks {contributionDays {contributionCount}}}
+    }
+    repositories(privacy:PUBLIC, ownerAffiliations:OWNER, first:25, after:$after,
+                 orderBy:{field:CREATED_AT, direction:ASC}) {
+      totalCount pageInfo { hasNextPage endCursor }
+      nodes {
+        id name owner { id } visibility isFork stargazerCount
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              history(first:1, author:{id:$author}, since:$since, until:$until) { totalCount }
+            }
+          }
+        }
+        languages(first:50, orderBy:{field:SIZE, direction:DESC}) {
+          edges { size node { name } }
+        }
       }
     }
   }
-}}
+}
 """
-user = json.loads(subprocess.check_output(["gh", "api", "graphql", "-f", "query="+query]))["data"]["user"]
+
+
+def fetch_page(cursor=None):
+    args = ["gh", "api", "graphql", "-f", "query="+query,
+            "-f", "author="+ACCOUNT_ID, "-f", "since="+start.isoformat(),
+            "-f", "until="+end.isoformat(), "-f", "fromDate="+start.isoformat(),
+            "-f", "toDate="+end.isoformat()]
+    if cursor:
+        args += ["-f", "after="+cursor]
+    response = json.loads(subprocess.check_output(args))
+    if response.get("errors"):
+        raise ValueError("Incomplete GitHub response")
+    user = response["data"]["user"]
+    if user["id"] != ACCOUNT_ID:
+        raise ValueError("Unexpected profile owner")
+    return user
+
+
+def collect_stats():
+    user = fetch_page()
+    repos = user["repositories"]
+    page = repos
+    while page["pageInfo"]["hasNextPage"]:
+        cursor = page["pageInfo"]["endCursor"]
+        if not cursor:
+            raise ValueError("Missing GitHub repository cursor")
+        page = fetch_page(cursor)["repositories"]
+        repos["nodes"].extend(page["nodes"])
+
+    nodes = repos["nodes"]
+    if len(nodes) != repos["totalCount"] or len({r["id"] for r in nodes}) != len(nodes):
+        raise ValueError("Repository list changed during refresh")
+
+    # Include public open-source contributions credited by GitHub. A new push
+    # can reach the default branch before the contribution calendar catches up.
+    activity = user["contributionsCollection"]
+    by_repo = {
+        entry["repository"]["id"]: entry["contributions"]["totalCount"]
+        for entry in user["annual"]["commitContributionsByRepository"]
+        if entry["repository"]["visibility"] == "PUBLIC"
+    }
+    for repo in nodes:
+        if repo["visibility"] != "PUBLIC" or repo["owner"]["id"] != ACCOUNT_ID:
+            raise ValueError("Unexpected repository visibility or ownership")
+        branch = repo["defaultBranchRef"]
+        if branch and not repo["isFork"]:
+            count = branch["target"]["history"]["totalCount"]
+            by_repo[repo["id"]] = max(count, by_repo.get(repo["id"], 0))
+    activity["totalCommitContributions"] = sum(by_repo.values())
+    return user
+
+
+user = collect_stats()
 calendar = user["contributionsCollection"]["contributionCalendar"]
 repos = user["repositories"]
 stars = sum(repo["stargazerCount"] for repo in repos["nodes"])
@@ -273,3 +347,25 @@ for artwork in ("chalkboard", "about", "about-mobile"):
     animated = Path("assets", f"{artwork}.svg").read_text()
     still = animated.replace("</defs>", "<style>*{animation:none!important}</style></defs>", 1)
     Path("assets", f"{artwork}-still.svg").write_text(still)
+
+
+# Keep the original SVGs as editable templates. New URLs prevent a cached
+# About card from showing old numbers after the workflow has committed.
+readme = Path("README.md")
+markdown = readme.read_text()
+folder = Path("assets/counters")
+folder.mkdir(exist_ok=True)
+commits = user["contributionsCollection"]["totalCommitContributions"]
+version = f'{repos["totalCount"]}-{stars}-{commits}'
+for stem in ("about", "about-mobile", "about-still", "about-mobile-still"):
+    image = folder / f"{stem}-{version}.svg"
+    image.write_bytes(Path("assets", stem + ".svg").read_bytes())
+    pattern = rf'"\./assets/(?:{stem}|counters/{stem}-\d+-\d+-\d+)\.svg"'
+    markdown, matches = re.subn(pattern, f'"./{image.as_posix()}"', markdown)
+    if matches != 1:
+        raise ValueError(f"Expected one About link for {stem}")
+    for old in folder.glob(f"{stem}-*.svg"):
+        if old != image and re.fullmatch(rf"{stem}-\d+-\d+-\d+\.svg", old.name):
+            old.unlink()
+readme.write_text(markdown)
+print(f"Public repos {repos['totalCount']} | Stars earned {stars} | Public commits in 365 days {commits}")

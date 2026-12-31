@@ -1,17 +1,30 @@
 name: Refresh profile statistics
 on:
+  push:
+    branches: [main]
+  watch:
+    types: [started]
   schedule:
-    - cron: "18 3 * * *"
+    - cron: "2-57/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
 concurrency: profile-city
 jobs:
   build:
+    if: github.repository == 'abhi0874/abhi0874' && github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /scripts/
+            /assets/*.svg
+            /assets/counters/
       - name: Refresh profile cards and contribution graphics
         env:
           GH_TOKEN: ${{ github.token }}
@@ -20,6 +33,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- README.md assets/counters/
           git add assets/about*.svg assets/chalkboard-still.svg
           git add assets/city.svg assets/trophies.svg assets/snake.svg assets/activity.svg assets/cart[0-5].svg
           if ! git diff --cached --quiet; then
