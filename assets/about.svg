@@ -39,13 +39,13 @@
 <clipPath id="value1"><rect y="39" width="166" height="48"/></clipPath>
 <g clip-path="url(#value1)">
 <g class="digits">
-<text x="83.0" y="76" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">24</text>
-<text x="83.0" y="28" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">24</text>
-<text x="83.0" y="-20" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">22</text>
+<text x="83.0" y="76" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">25</text>
+<text x="83.0" y="28" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">25</text>
+<text x="83.0" y="-20" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">23</text>
 <text x="83.0" y="-68" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">21</text>
-<text x="83.0" y="-116" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">18</text>
+<text x="83.0" y="-116" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">19</text>
 <text x="83.0" y="-164" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">15</text>
-<text x="83.0" y="-212" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">10</text>
+<text x="83.0" y="-212" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">11</text>
 <text x="83.0" y="-260" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">6</text>
 <text x="83.0" y="-308" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">0</text>
 </g></g></g>
@@ -71,12 +71,12 @@
 <clipPath id="value3"><rect y="39" width="166" height="48"/></clipPath>
 <g clip-path="url(#value3)">
 <g class="digits">
-<text x="83.0" y="76" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">102</text>
-<text x="83.0" y="28" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">100</text>
-<text x="83.0" y="-20" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">96</text>
-<text x="83.0" y="-68" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">88</text>
-<text x="83.0" y="-116" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">76</text>
-<text x="83.0" y="-164" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">62</text>
+<text x="83.0" y="76" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">103</text>
+<text x="83.0" y="28" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">101</text>
+<text x="83.0" y="-20" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">97</text>
+<text x="83.0" y="-68" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">89</text>
+<text x="83.0" y="-116" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">77</text>
+<text x="83.0" y="-164" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">63</text>
 <text x="83.0" y="-212" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">45</text>
 <text x="83.0" y="-260" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">24</text>
 <text x="83.0" y="-308" fill="#faf8f1" font-family="G,sans-serif" font-size="41" text-anchor="middle">0</text>

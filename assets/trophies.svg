@@ -14,7 +14,7 @@ text{font-family:Arial,sans-serif;fill:#f7f9fc;font-weight:700}
     <rect width="328" height="107" rx="14" fill="#61f6e7" fill-opacity=".05" stroke="#61f6e7" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#61f6e7" stroke-width="2" class="spark" style="animation-delay:-0.35s"/>
     <path d="M3 7l9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5m-9 5v10" transform="translate(35 34) scale(1.65)" fill="none" stroke="#61f6e7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="104" y="42" font-size="23" style="fill:#61f6e7">Public repos</text><text x="104" y="79" font-size="31">24</text></g><g class="badge" style="animation-delay:0.5s" transform="translate(717,90)">
+    <text x="104" y="42" font-size="23" style="fill:#61f6e7">Public repos</text><text x="104" y="79" font-size="31">25</text></g><g class="badge" style="animation-delay:0.5s" transform="translate(717,90)">
     <rect width="328" height="107" rx="14" fill="#ffd389" fill-opacity=".05" stroke="#ffd389" stroke-opacity=".45"/>
     <circle cx="55" cy="54" r="33" fill="none" stroke="#ffd389" stroke-width="2" class="spark" style="animation-delay:-0.7s"/>
     <path d="M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z" transform="translate(35 34) scale(1.65)" fill="none" stroke="#ffd389" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
