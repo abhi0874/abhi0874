@@ -102,8 +102,38 @@ def collect_stats():
     return user
 
 
+def profile_calendar(fallback):
+    """Match the public past-year graph when it differs from the API calendar."""
+    try:
+        page = subprocess.check_output([
+            "curl", "--fail", "--silent", "--show-error", "--max-time", "10",
+            "https://github.com/users/abhi0874/contributions",
+        ]).decode("utf-8")
+        # The graph's tooltips identify the day and week of each cell.
+        entries = re.findall(
+            r'for="contribution-day-component-(\d+)-(\d+)"[^>]*>(No|[\d,]+) contributions? on ',
+            page,
+        )
+        heading = re.search(r'([\d,]+)\s+contributions?\s+in the last year', page)
+        if not heading or not 365 <= len(entries) <= 371:
+            raise ValueError("Incomplete public calendar")
+        days = sorted((int(week), int(day), int(count.replace("No", "0").replace(",", "")))
+                      for day, week, count in entries)
+        if any(week * 7 + day != i for i, (week, day, _) in enumerate(days)):
+            raise ValueError("Missing or duplicate calendar cells")
+        total = sum(count for _, _, count in days)
+        if total != int(heading[1].replace(",", "")):
+            raise ValueError("Calendar total mismatch")
+        weeks = [{"contributionDays": [{"contributionCount": count} for _, _, count in days[i:i+7]]}
+                 for i in range(0, len(days), 7)]
+        return {"weeks": weeks, "totalContributions": total}
+    except (OSError, ValueError, subprocess.CalledProcessError) as error:
+        print(f"Using the GitHub API calendar: {error}")
+        return fallback
+
+
 user = collect_stats()
-calendar = user["contributionsCollection"]["contributionCalendar"]
+calendar = profile_calendar(user["contributionsCollection"]["contributionCalendar"])
 repos = user["repositories"]
 stars = sum(repo["stargazerCount"] for repo in repos["nodes"])
 rng = random.Random(187)
@@ -188,6 +218,8 @@ snake += '</svg>'
 Path('assets/snake.svg').write_text(snake+'\n')
 
 # Build the milestones from the same calendar as the skyline.
+best_day = max((day["contributionCount"] for week in weeks for day in week["contributionDays"]), default=0)
+print(f"Best day: {best_day} contributions | Active days: {len(active)}")
 since = datetime.fromisoformat(user['createdAt'].replace('Z','+00:00'))
 font = Path('scripts/pixel.woff2').read_bytes()
 panel = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 376" width="1080" height="376">
@@ -204,7 +236,7 @@ items = [
     ('Public repos',repos['totalCount'],'#61f6e7','M3 7l9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5m-9 5v10'),
     ('Stars earned',stars,'#ffd389','M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z'),
     ('Active days',len(active),'#99e4ab','M2 14h5l3-9 4 15 3-9 2 3h3'),
-    ('Best day',str(max((d["contributionCount"] for w in weeks for d in w["contributionDays"]),default=0))+' contributions','#fc957c','M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2v2q0 5 6 5M18 5h4v2q0 5-6 5M12 15v6M7 21h10'),
+    ('Best day',f'{best_day} contributions','#fc957c','M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2v2q0 5 6 5M18 5h4v2q0 5-6 5M12 15v6M7 21h10'),
     ('Next milestone',str((stars//25+1)*25)+' stars','#ffcf89','M5 10h14v11H5ZM8 10V7a4 4 0 0 1 8 0v3m-4 4v3')
 ]
 for i,(name,value,c,icon) in enumerate(items):
@@ -367,5 +399,15 @@ for stem in ("about", "about-mobile", "about-still", "about-mobile-still"):
     for old in folder.glob(f"{stem}-*.svg"):
         if old != image and re.fullmatch(rf"{stem}-\d+-\d+-\d+\.svg", old.name):
             old.unlink()
+# Refresh the trophy URL when its visible values change.
+trophy = folder / f"trophies-{repos['totalCount']}-{stars}-{len(active)}-{best_day}.svg"
+trophy.write_bytes(Path("assets/trophies.svg").read_bytes())
+markdown, matches = re.subn(r'"\./assets/(?:trophies|counters/trophies-\d+-\d+-\d+-\d+)\.svg"',
+                            f'"./{trophy.as_posix()}"', markdown)
+if matches != 1:
+    raise ValueError("Expected one trophy link")
+for old in folder.glob("trophies-*.svg"):
+    if old != trophy and re.fullmatch(r"trophies-\d+-\d+-\d+-\d+\.svg", old.name):
+        old.unlink()
 readme.write_text(markdown)
 print(f"Public repos {repos['totalCount']} | Stars earned {stars} | Public commits in 365 days {commits}")

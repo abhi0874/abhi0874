@@ -68,7 +68,7 @@ I gave Liquid LFM3 two tasks, Wednesday first and Monday second. The writer kept
 
 ## Achievements
 
-<img width="100%" src="./assets/trophies.svg" alt="GitHub milestones since November 2023, including public repositories, stars and active days."/>
+<img width="100%" src="./assets/counters/trophies-25-27-45-23.svg" alt="GitHub milestones since November 2023, including public repositories, stars and active days."/>
 
 ## Contributions
 
@@ -105,7 +105,7 @@ I animated the chalk strokes with SVG paths and used Google Flow to bring my ava
 
 I used the cover art from my portfolio for the project cards. A <a href="./scripts/city.py"><img src="./assets/pill-script.svg" alt="Python script"/></a> updates my About me stats, skyline, snake, activity charts and milestones from my GitHub activity. The language chart uses GitHub’s code size totals for the six cards under More projects. A <a href="./.github/workflows/city.yml"><img src="./assets/pill-workflow.svg" alt="scheduled workflow"/></a> runs on pushes and new stars here, with checks scheduled every five minutes for changes elsewhere. GitHub can delay those checks. The About card counts my public repositories, their stars and my public commits over the past 365 days.
 
-Design inspiration from <a href="https://github.com/Meghamittal0920"><img src="./assets/pill-inspiration.svg" alt="Megha Mittal"/></a>. Icons from <a href="https://simpleicons.org/"><img src="./assets/pill-icons.svg" alt="Simple Icons"/></a>. <a href="./licenses/"><img src="./assets/pill-licenses.svg" alt="Font and icon licenses"/></a>.
+Icons from <a href="https://simpleicons.org/"><img src="./assets/pill-icons.svg" alt="Simple Icons"/></a>. <a href="./licenses/"><img src="./assets/pill-licenses.svg" alt="Font and icon licenses"/></a>.
 
 </details>
 
